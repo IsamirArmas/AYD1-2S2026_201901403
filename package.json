@@ -1,0 +1,24 @@
+{
+  "name": "ayd1-2s2026_201901403",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">\r   <!-- Reemplaza este logo con el de la USAC o tu logo personal si lo deseas -->\r   <img src=\"https://upload.wikimedia.org/wikipedia/commons/4/4a/Usac_logo.png\" alt=\"Logo USAC\" width=\"120\"/>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IsamirArmas/AYD1-2S2026_201901403.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/IsamirArmas/AYD1-2S2026_201901403/issues"
+  },
+  "homepage": "https://github.com/IsamirArmas/AYD1-2S2026_201901403#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
